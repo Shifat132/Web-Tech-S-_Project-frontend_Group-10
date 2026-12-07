@@ -64,7 +64,7 @@ function validateOfferingCombination(courseIsValid, semesterIsValid, sectionIsVa
 {
     if (!courseIsValid || !semesterIsValid || !sectionIsValid)
     {
-        return true; // The individual field already explains its error.
+        return true; 
     }
     let code = document.getElementById("OfferCourse").value;
     let semester = document.getElementById("OfferSemester").value;
@@ -105,7 +105,7 @@ function validateFacultySchedule(semesterIsValid, facultyIsValid, scheduleIsVali
 function validateCourseOfferingForm()
 {
     clearResult("OfferingResult");
-    // Run all field checks before combining their results.
+   
     let validCourse = validateSelect("OfferCourse", coordinatorCourseCodes(), "a course");
     let validSemester = validateSelect("OfferSemester", academicSemesters, "a semester");
     let validSection = validateOfferingSection();
@@ -127,7 +127,7 @@ function validateCourseOfferingForm()
             schedule: document.getElementById("OfferSchedule").value
         };
         academicOfferings.push(offering);
-        // Keep the current filters. A new offering might be outside their results.
+        
         filterSemesterSchedule();
         showResult("OfferingResult", true, "Offering added temporarily on this page. The schedule table uses your current filters; clear them to see all offerings.");
     }
@@ -201,7 +201,6 @@ function filterSemesterSchedule()
 function resetScheduleFilters()
 {
     clearFormErrors("ScheduleFilterForm", "FilterResult");
-    // Set the known default before rendering; native reset happens after this handler.
     document.getElementById("FilterSemester").value = "";
     document.getElementById("FilterDepartment").value = "";
     renderSemesterSchedule("", "");

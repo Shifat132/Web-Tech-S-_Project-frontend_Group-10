@@ -1,7 +1,6 @@
 function validateAdvisorRegistrationForm()
 {
     clearAdvisorRegistrationResult();
-    // Run each check before combining the results so every field gets feedback.
     let validName = validateName("AdvisorName");
     let validID = validateStaffID("AdvisorID", /^FAC-[0-9]{4}$/, "FAC-1001");
     let validEmail = validateRegistrationEmail("AdvisorEmail");

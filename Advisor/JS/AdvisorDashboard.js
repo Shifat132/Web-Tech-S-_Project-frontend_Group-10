@@ -1,4 +1,3 @@
-// Notes exist only in this page's memory. No records are sent to a server.
 let advisingNotes = [];
 let advisingStatuses = ["Pending", "Approved", "Needs Revision"];
 

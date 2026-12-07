@@ -31,7 +31,6 @@ function validateStudentEmail()
 function validateStudentRegistrationForm()
 {
     clearRegistrationResult();
-    // Check each field first so all errors appear together.
     let validName = validateName("StudentName");
     let validID = validateStudentID();
     let validEmail = validateStudentEmail();
