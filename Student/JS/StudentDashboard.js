@@ -53,7 +53,7 @@ function showSampleProgress()
     document.getElementById("ProgressCredits").textContent = total;
 }
 
-// The two text/number fields use the same simple label/input/error structure.
+
 function addGPAInput(row, id, labelText, type)
 {
     let group = document.createElement("div");

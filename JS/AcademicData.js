@@ -1,4 +1,3 @@
-// Fictional teaching data. Each dashboard gets a fresh copy when its page opens.
 let semesterCreditLimit = 18;
 let academicSemesters = ["Fall 2026", "Spring 2027", "Summer 2027"];
 let academicDepartments = ["CSE", "EEE", "BBA", "General"];

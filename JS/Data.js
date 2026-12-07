@@ -1,4 +1,3 @@
-// Sample accounts for the four roles.
 let demoAccounts = [
     { role: "student", email: "student@studybuddy.example", password: "StudyBuddy1", page: "Student/StudentDashboard.html" },
     { role: "admin", email: "admin@studybuddy.example", password: "StudyBuddy1", page: "Admin/AdminDashboard.html" },
@@ -6,7 +5,6 @@ let demoAccounts = [
     { role: "coordinator", email: "coordinator@studybuddy.example", password: "StudyBuddy1", page: "Coordinator/CoordinatorDashboard.html" }
 ];
 
-// This array exists only while Login.html stays open. Nothing is saved to storage.
 let registeredAccounts = [];
 let programs = ["CSE", "EEE", "BBA"];
 let semesters = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"];

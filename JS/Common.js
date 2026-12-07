@@ -1,4 +1,3 @@
-// Each validation function returns true or false, like the HMS sample.
 function showError(inputId, message)
 {
     document.getElementById(inputId + "Error").textContent = message;
@@ -198,7 +197,6 @@ function togglePassword(inputId, checkbox)
     }
 }
 
-// Shared numeric checks for credits and seat counts.
 function validateNumber(inputId, label, min, max, whole)
 {
     let value = document.getElementById(inputId).value.trim();

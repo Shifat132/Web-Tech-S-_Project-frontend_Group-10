@@ -1,6 +1,5 @@
 function loadLoginPage()
 {
-    // The forms remain disabled if JavaScript cannot run.
     let groups = document.querySelectorAll("fieldset");
     for (let i = 0; i < groups.length; i++)
     {
@@ -110,7 +109,7 @@ function showRegistration(role)
         role = document.getElementById("LoginRole").value;
         if (role === "")
         {
-            role = "student"; // Supports the existing Student Registration link.
+            role = "student"; 
         }
     }
     if (role !== "student" && role !== "advisor" && role !== "coordinator")
@@ -151,7 +150,6 @@ function showLogin(registeredRole)
     resetLoginForm();
     if (registeredRole)
     {
-        // Find the latest account from the form whose Go to login button was used.
         for (let i = registeredAccounts.length - 1; i >= 0; i--)
         {
             let account = registeredAccounts[i];
@@ -228,7 +226,6 @@ function resetLoginForm()
 {
     clearFormErrors("LoginForm", "LoginResult");
     document.getElementById("LoginPassword").type = "password";
-    // Native form reset returns the role select to its empty first option.
     document.body.className = "";
     updateRegistrationLink("");
 }
