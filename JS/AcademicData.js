@@ -25,7 +25,7 @@ let academicStudents = [
     { id: "23-55368-3 ", name: "SHAFAYET MAJUMDER", email: "shifat@example.com", department: "EEE", completed: ["MAT101", "EEE101"] },
     { id: "20-44106-2 ", name: "FOYJUNNESA MISHKAT", email: "foyjunnesa@example.com", department: "BBA", completed: ["ENG101", "BBA101"] }
 ];
-let academicFaculty = ["Dr. Farhana Ahmed", "Mr. Imran Hossain", "Ms. Tasnim Rahman"];
+let academicFaculty = ["Dr. Farhana Ahmed", "Md. Sazid Uddin", "Ms. Tasnim Rahman"];
 let academicSchedules = ["Sunday / Tuesday 09:00-10:30", "Sunday / Tuesday 11:00-12:30", "Monday / Wednesday 09:00-10:30", "Monday / Wednesday 14:00-15:30"];
 let academicOfferings = [
     { courseCode: "CSE101", semester: "Fall 2026", section: "A", faculty: "Md. Sazid Uddin", seats: 35, schedule: "Sunday / Tuesday 09:00-10:30" },
