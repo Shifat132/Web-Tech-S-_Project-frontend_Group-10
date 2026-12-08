@@ -20,32 +20,32 @@ let academicCourses = [
     { code: "EEE101", title: "Basic Electrical Circuits", credits: 3, department: "EEE", prerequisite: "" }
 ];
 let academicStudents = [
-    { id: "26-12345-3", name: "Amina Rahman", email: "amina@example.com", department: "CSE", completed: ["CSE101", "MAT101", "ENG101"] },
-    { id: "26-12346-3", name: "Tanvir Hasan", email: "tanvir@example.com", department: "CSE", completed: ["CSE101", "CSE102", "MAT101"] },
-    { id: "26-12347-3", name: "Nadia Islam", email: "nadia@example.com", department: "EEE", completed: ["MAT101", "EEE101"] },
-    { id: "26-12348-3", name: "Rafi Ahmed", email: "rafi@example.com", department: "BBA", completed: ["ENG101", "BBA101"] }
+    { id: "24-56233-1 ", name: "ABU RAYHAN", email: "rayhan@example.com", department: "CSE", completed: ["CSE101", "MAT101", "ENG101"] },
+    { id: "23-55389-3", name: "JOYNOB ISLAM", email: "joynob@example.com", department: "CSE", completed: ["CSE101", "CSE102", "MAT101"] },
+    { id: "23-55368-3 ", name: "SHAFAYET MAJUMDER", email: "shifat@example.com", department: "EEE", completed: ["MAT101", "EEE101"] },
+    { id: "20-44106-2 ", name: "FOYJUNNESA MISHKAT", email: "foyjunnesa@example.com", department: "BBA", completed: ["ENG101", "BBA101"] }
 ];
 let academicFaculty = ["Dr. Farhana Ahmed", "Mr. Imran Hossain", "Ms. Tasnim Rahman"];
 let academicSchedules = ["Sunday / Tuesday 09:00-10:30", "Sunday / Tuesday 11:00-12:30", "Monday / Wednesday 09:00-10:30", "Monday / Wednesday 14:00-15:30"];
 let academicOfferings = [
-    { courseCode: "CSE101", semester: "Fall 2026", section: "A", faculty: "Mr. Imran Hossain", seats: 35, schedule: "Sunday / Tuesday 09:00-10:30" },
+    { courseCode: "CSE101", semester: "Fall 2026", section: "A", faculty: "Md. Sazid Uddin", seats: 35, schedule: "Sunday / Tuesday 09:00-10:30" },
     { courseCode: "CSE102", semester: "Fall 2026", section: "A", faculty: "Dr. Farhana Ahmed", seats: 30, schedule: "Sunday / Tuesday 11:00-12:30" },
     { courseCode: "CSE201", semester: "Fall 2026", section: "A", faculty: "Dr. Farhana Ahmed", seats: 25, schedule: "Monday / Wednesday 09:00-10:30" },
     { courseCode: "CSE202", semester: "Fall 2026", section: "A", faculty: "Ms. Tasnim Rahman", seats: 30, schedule: "Monday / Wednesday 14:00-15:30" },
-    { courseCode: "MAT101", semester: "Fall 2026", section: "A", faculty: "Mr. Imran Hossain", seats: 40, schedule: "Monday / Wednesday 14:00-15:30" },
+    { courseCode: "MAT101", semester: "Fall 2026", section: "A", faculty: "Md. Sazid Uddin", seats: 40, schedule: "Monday / Wednesday 14:00-15:30" },
     { courseCode: "ENG101", semester: "Fall 2026", section: "A", faculty: "Ms. Tasnim Rahman", seats: 35, schedule: "Monday / Wednesday 09:00-10:30" },
-    { courseCode: "BBA101", semester: "Fall 2026", section: "A", faculty: "Mr. Imran Hossain", seats: 35, schedule: "Sunday / Tuesday 11:00-12:30" },
+    { courseCode: "BBA101", semester: "Fall 2026", section: "A", faculty: "Md. Sazid Uddin", seats: 35, schedule: "Sunday / Tuesday 11:00-12:30" },
     { courseCode: "CSE102", semester: "Spring 2027", section: "A", faculty: "Ms. Tasnim Rahman", seats: 35, schedule: "Monday / Wednesday 09:00-10:30" },
     { courseCode: "CSE202", semester: "Spring 2027", section: "A", faculty: "Dr. Farhana Ahmed", seats: 30, schedule: "Sunday / Tuesday 11:00-12:30" },
-    { courseCode: "CSE301", semester: "Spring 2027", section: "A", faculty: "Mr. Imran Hossain", seats: 25, schedule: "Monday / Wednesday 14:00-15:30" },
+    { courseCode: "CSE301", semester: "Spring 2027", section: "A", faculty: "Md. Sazid Uddin", seats: 25, schedule: "Monday / Wednesday 14:00-15:30" },
     { courseCode: "EEE101", semester: "Spring 2027", section: "A", faculty: "Ms. Tasnim Rahman", seats: 30, schedule: "Sunday / Tuesday 09:00-10:30" },
     { courseCode: "CSE201", semester: "Summer 2027", section: "A", faculty: "Dr. Farhana Ahmed", seats: 25, schedule: "Sunday / Tuesday 09:00-10:30" },
-    { courseCode: "MAT101", semester: "Summer 2027", section: "A", faculty: "Mr. Imran Hossain", seats: 30, schedule: "Monday / Wednesday 14:00-15:30" }
+    { courseCode: "MAT101", semester: "Summer 2027", section: "A", faculty: "Md. Sazid Uddin", seats: 30, schedule: "Monday / Wednesday 14:00-15:30" }
 ];
 let academicPlans = [
-    { id: "PLAN-1", studentId: "26-12345-3", semester: "Fall 2026", courses: ["CSE102", "BBA101"], status: "Pending" },
-    { id: "PLAN-2", studentId: "26-12346-3", semester: "Spring 2027", courses: ["CSE202", "EEE101"], status: "Needs Revision" },
-    { id: "PLAN-3", studentId: "26-12346-3", semester: "Summer 2027", courses: ["CSE201"], status: "Approved" }
+    { id: "PLAN-1", studentId: "20-44106-2", semester: "Fall 2026", courses: ["CSE102", "BBA101"], status: "Pending" },
+    { id: "PLAN-2", studentId: "23-55389-3", semester: "Spring 2027", courses: ["CSE202", "EEE101"], status: "Needs Revision" },
+    { id: "PLAN-3", studentId: "24-56233-1", semester: "Summer 2027", courses: ["CSE201"], status: "Approved" }
 ];
 
 function getAcademicCourse(code)
