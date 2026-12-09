@@ -43,9 +43,9 @@ let academicOfferings = [
     { courseCode: "MAT101", semester: "Summer 2027", section: "A", faculty: "Md. Sazid Uddin", seats: 30, schedule: "Monday / Wednesday 14:00-15:30" }
 ];
 let academicPlans = [
-    { id: "PLAN-1", studentId: "20-44106-2", semester: "Fall 2026", courses: ["CSE102", "BBA101"], status: "Pending" },
+    { id: "PLAN-1", studentId: "20-44106-2 ", semester: "Fall 2026", courses: ["CSE102", "BBA101"], status: "Pending" },
     { id: "PLAN-2", studentId: "23-55389-3", semester: "Spring 2027", courses: ["CSE202", "EEE101"], status: "Needs Revision" },
-    { id: "PLAN-3", studentId: "24-56233-1", semester: "Summer 2027", courses: ["CSE201"], status: "Approved" }
+    { id: "PLAN-3", studentId: "24-56233-1 ", semester: "Summer 2027", courses: ["CSE201"], status: "Approved" }
 ];
 
 function getAcademicCourse(code)
